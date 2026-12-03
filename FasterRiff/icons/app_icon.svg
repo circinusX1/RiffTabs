@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#bgGrad)" stroke="#334155" stroke-width="6"/>
+  <rect x="44" y="64" width="168" height="128" rx="14" fill="#23170f" stroke="#475569" stroke-width="3"/>
+  <line x1="86" y1="64" x2="86" y2="192" stroke="#64748b" stroke-width="3"/>
+  <line x1="128" y1="64" x2="128" y2="192" stroke="#64748b" stroke-width="3"/>
+  <line x1="170" y1="64" x2="170" y2="192" stroke="#64748b" stroke-width="3"/>
+  <line x1="44" y1="88" x2="212" y2="88" stroke="#94a3b8" stroke-width="2.5"/>
+  <line x1="44" y1="114" x2="212" y2="114" stroke="#94a3b8" stroke-width="3"/>
+  <line x1="44" y1="142" x2="212" y2="142" stroke="#b45309" stroke-width="3.5"/>
+  <line x1="44" y1="168" x2="212" y2="168" stroke="#b45309" stroke-width="4"/>
+  <circle cx="107" cy="128" r="7" fill="#7f1d1d"/>
+  <circle cx="65" cy="168" r="11" fill="url(#amberGrad)" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="107" cy="142" r="11" fill="url(#amberGrad)" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="149" cy="114" r="11" fill="url(#emeraldGrad)" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="191" cy="88" r="11" fill="url(#amberGrad)" stroke="#ffffff" stroke-width="2"/>
+  <path d="M188 142 C214 142, 224 168, 204 196 C194 210, 182 210, 172 196 C152 168, 162 142, 188 142 Z"
+        fill="url(#amberGrad)" stroke="#020617" stroke-width="4"/>
+</svg>

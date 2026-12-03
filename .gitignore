@@ -1,0 +1,16 @@
+build/
+build*/
+.qtcreator
+bin/*
+FasterRiff/bin
+FasterRiff/build*
+FasterRiff/.qtcreator
+RiffTabs/bin/AppDir
+RiffTabs/bin/*.o
+RiffTabs/bin/*.h
+RiffTabs/bin/*.cpp
+*.AppImage
+RiffTabs/build*
+RiffTabs/.qtcreator
+*App*
+
