@@ -1,5 +1,7 @@
+## Main link
+  * [GHITARA](https://ghitara.com)
 ## RiffTabs
-   * Works almost as old Fander;s RiffStation app
+   * Works almost as old Fander's RiffStation app
    * See releases windows11/Linux 
 <img width="1389" height="920" alt="image" src="https://github.com/user-attachments/assets/41176944-4eea-4a0b-a53d-dcdcbb878786" />
 
