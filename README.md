@@ -1,5 +1,5 @@
 ## GUITAR TOOLS
-* All utilities were written in C++ with QT Widgets
+* All utilities were written in C++ (QT 6.X)
 
   * The web version of the RiffTabs
      * [RiffTabs](https://ghitara.com/extensions/riff.php)]
