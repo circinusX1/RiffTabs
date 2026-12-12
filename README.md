@@ -1,4 +1,36 @@
-## GUITAR TOOLS
+# Intro
+🎸 **Three Open-Source Guitar Training Applications – Free, Ad-Free, and Pop-Up-Free!**
+
+Over the past two weeks, I've developed three guitar training applications with the assistance of AI tools, combining Gemini, Claude, and Grok.
+
+All applications are open source, with pre-built versions available for **Linux and Windows** under the **Releases** section of the project page.
+
+Search for **RiffTabs on GitHub** to find the project!
+
+Here's a quick overview:
+
+**1. RiffTabs – Fender RiffStation Remake**
+
+A modern remake inspired by the original Fender RiffStation, bringing back its useful guitar practice and audio analysis capabilities.
+
+**2. Guitar Scale & Speed Trainer**
+
+Choose any section of the guitar fretboard you want to practice. The application generates random notes within your selected root note and scale, helping you improve your fretboard knowledge and accuracy.
+
+You can also configure training sessions with progressive BPM settings, starting at a slower tempo and gradually increasing the speed over a duration of your choice.
+
+**3. Real-Time Note Detector**
+
+An application designed to analyze your guitar playing during solos and identify the most probable notes you're playing.
+
+**The idea behind all three projects:** practical guitar training tools, completely free, open source, with no advertisements, no pop-ups, and no subscriptions.
+
+Check them out, give them a try, and feel free to contribute, report bugs, or share suggestions!
+
+🎸 Happy practicing!
+-- --
+
+# Web versions
 * All utilities were written in C++ (QT 6.X)
 
   *  The web version of the RiffTabs
