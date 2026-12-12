@@ -1,7 +1,7 @@
 ## GUITAR TOOLS
 * All utilities were written in C++ (QT 6.X)
 
-  * The web version of the RiffTabs
+  *  The web version of the RiffTabs
      * [RiffTabs](https://ghitara.com/extensions/riff.php)
   * The web version of the Tutor
      * [RiffTutor](https://ghitara.com/extensions/riff.php)
@@ -17,7 +17,7 @@
 -- --  
 
 ## RiffTabs
-   * Works almost as old Fander's RiffStation app
+   * Works almost as old Fander's RiffStation windows application
    * See releases windows11/Linux
      
 <img width="1389" height="920" alt="image" src="https://github.com/user-attachments/assets/41176944-4eea-4a0b-a53d-dcdcbb878786" />
@@ -25,6 +25,9 @@
 -- --  
 
 ## RiffTrain
+   * Generate random notes / scales or pick a known song form the list
+      in the given scale, starting from root note in within a fret selected area
+   * Tran mode, select start BPM< end BPM and training time. Explore options to discover more features.   
    * Second tab plays MIDI and or GP files
    * First tab your guitar trainer
       *   Generate random notes into a given scale on a selected portion of fretboard
@@ -38,6 +41,7 @@
 -- --  
 
 ## Note Detetcter
+   * During solo, and shred, sows you what note you hit on the fretboard. Has presets for different guitar styles.
 
 <img width="1138" height="766" alt="image" src="https://github.com/user-attachments/assets/c9977b03-a1a2-4ca0-9a14-3815c63ff13e" />
 
