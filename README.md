@@ -2,8 +2,8 @@
 ##### C++Desktop applications
 
    Check [releases](https://github.com/circinusX1/RiffTabs/releases) link in github for windows and linux prebuild
-   Linux applicaitona re deployed in AppRUn with all QT and system dependencies packed.
-   Windows is deployed as a zipped folder with all dependencies in that folder. 
+   Linux applicaitons are deployed in AppRun with all QT and system dependencies packed.
+   Windows is deployed as a zipped folder with all dependencies in that folder. Unzip and run the exe.
 -- --  
 
 # Web versions
