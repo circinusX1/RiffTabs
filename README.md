@@ -6,6 +6,8 @@
   * The main web site with more tools
      * [GHITARA](https://ghitara.com)
 
+#####
+   Check releases link in github for windows and linux prebuild
 -- --  
 
 ## RiffTabs
