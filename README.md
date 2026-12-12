@@ -12,6 +12,8 @@
 
 #####
    Check releases link in github for windows and linux prebuild
+   Linux applicaitona re deployed in AppRUn with all QT and system dependencies packed.
+   Windows is deployed as a zipped folder with all dependencies in that folder. 
 -- --  
 
 ## RiffTabs
