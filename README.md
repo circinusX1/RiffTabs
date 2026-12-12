@@ -8,6 +8,7 @@
 
 # Web versions
 
+ ### Not optimised for mobile view. Use a computer to access these pages
   *  The web version of the RiffTabs
      * [Riff Tabs](https://ghitara.com/riff/index.php)
   * The web version of the Tutor
