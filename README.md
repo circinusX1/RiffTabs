@@ -1,4 +1,6 @@
-## LINKS
+## GUITAR TOOLS
+* All utilities were written in C++ with QT Widgets
+
   * The web version of the RiffTabs
      * [RiffTabs](https://ghitara.com/extensions/riff.php)]
   * The web version of the Tutor
