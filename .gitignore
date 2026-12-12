@@ -12,5 +12,15 @@ RiffTabs/bin/*.cpp
 *.AppImage
 RiffTabs/build*
 RiffTabs/.qtcreator
-*App*
+RiffTabs/nnls-chroma/.*
+RiffTabs/nnls-chroma/build*
+RiffTabs/vamp-plugin-sdk/.*
+RiffTabs/vamp-plugin-sdk/build*
+*.AppDir
+*.AppRun
+*.o
+*.map
+moc_*
+*.zip
+
 

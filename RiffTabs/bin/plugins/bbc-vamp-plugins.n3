@@ -17,10 +17,6 @@
     vamp:identifier "bbc-vamp-plugins"  ; 
     vamp:available_plugin plugbase:bbc-energy ; 
     vamp:available_plugin plugbase:bbc-intensity ; 
-<<<<<<< HEAD:bin/plugins/bbc-vamp-plugins.n3
-=======
-    vamp:available_plugin plugbase:bbc-peaks ; 
->>>>>>> 5683d94 (new muzic):RiffTabs/bin/plugins/bbc-vamp-plugins.n3
     vamp:available_plugin plugbase:bbc-rhythm ; 
     vamp:available_plugin plugbase:bbc-spectral-contrast ; 
     vamp:available_plugin plugbase:bbc-spectral-flux ; 
@@ -33,7 +29,6 @@ plugbase:bbc-energy a   vamp:Plugin ;
     vamp:name             "Energy" ;
     dc:description        """""" ;
     foaf:maker            [ foaf:name "BBC" ] ; # FIXME could give plugin author's URI here
-<<<<<<< HEAD:bin/plugins/bbc-vamp-plugins.n3
     dc:rights             """(c) 2013 British Broadcasting Corporation""" ;
 #   cc:license            <Place plugin license URI here and uncomment> ; 
     vamp:identifier       "bbc-energy" ;
@@ -56,26 +51,6 @@ plugbase:bbc-energy_param_threshold a  vamp:Parameter ;
     vamp:unit           ""  ;
     vamp:default_value   1 ;
     vamp:value_names     ();
-=======
-    dc:rights             """(c) 2014 British Broadcasting Corporation""" ;
-#   cc:license            <Place plugin license URI here and uncomment> ; 
-    vamp:identifier       "bbc-energy" ;
-    vamp:vamp_API_version vamp:api_version_2 ;
-    owl:versionInfo       "3" ;
-    vamp:input_domain     vamp:TimeDomain ;
-
-    vamp:parameter   plugbase:bbc-energy_param_root ;
-    vamp:parameter   plugbase:bbc-energy_param_avgwindow ;
-    vamp:parameter   plugbase:bbc-energy_param_avgpercentile ;
-    vamp:parameter   plugbase:bbc-energy_param_dipthresh ;
-    vamp:parameter   plugbase:bbc-energy_param_threshold ;
-
-    vamp:output      plugbase:bbc-energy_output_rmsenergy ;
-    vamp:output      plugbase:bbc-energy_output_rmsdelta ;
-    vamp:output      plugbase:bbc-energy_output_lowenergy ;
-    vamp:output      plugbase:bbc-energy_output_average ;
-    vamp:output      plugbase:bbc-energy_output_pdip ;
->>>>>>> 5683d94 (new muzic):RiffTabs/bin/plugins/bbc-vamp-plugins.n3
     .
 plugbase:bbc-energy_param_root a  vamp:QuantizedParameter ;
     vamp:identifier     "root" ;
@@ -88,49 +63,6 @@ plugbase:bbc-energy_param_root a  vamp:QuantizedParameter ;
     vamp:default_value   1 ;
     vamp:value_names     ();
     .
-<<<<<<< HEAD:bin/plugins/bbc-vamp-plugins.n3
-=======
-plugbase:bbc-energy_param_avgwindow a  vamp:Parameter ;
-    vamp:identifier     "avgwindow" ;
-    dc:title            "Moving average window size" ;
-    dc:format           "seconds" ;
-    vamp:min_value       0.001 ;
-    vamp:max_value       10 ;
-    vamp:unit           "seconds"  ;
-    vamp:default_value   1 ;
-    vamp:value_names     ();
-    .
-plugbase:bbc-energy_param_avgpercentile a  vamp:Parameter ;
-    vamp:identifier     "avgpercentile" ;
-    dc:title            "Moving average percentile" ;
-    dc:format           "" ;
-    vamp:min_value       0 ;
-    vamp:max_value       100 ;
-    vamp:unit           ""  ;
-    vamp:default_value   3 ;
-    vamp:value_names     ();
-    .
-plugbase:bbc-energy_param_dipthresh a  vamp:Parameter ;
-    vamp:identifier     "dipthresh" ;
-    dc:title            "Dip threshold" ;
-    dc:format           "" ;
-    vamp:min_value       0 ;
-    vamp:max_value       10 ;
-    vamp:unit           ""  ;
-    vamp:default_value   3 ;
-    vamp:value_names     ();
-    .
-plugbase:bbc-energy_param_threshold a  vamp:Parameter ;
-    vamp:identifier     "threshold" ;
-    dc:title            "Low energy threshold" ;
-    dc:format           "" ;
-    vamp:min_value       0 ;
-    vamp:max_value       10 ;
-    vamp:unit           ""  ;
-    vamp:default_value   1 ;
-    vamp:value_names     ();
-    .
->>>>>>> 5683d94 (new muzic):RiffTabs/bin/plugins/bbc-vamp-plugins.n3
 plugbase:bbc-energy_output_rmsenergy a  vamp:DenseOutput ;
     vamp:identifier       "rmsenergy" ;
     dc:title              "RMS Energy" ;
@@ -142,20 +74,6 @@ plugbase:bbc-energy_output_rmsenergy a  vamp:DenseOutput ;
 #   vamp:computes_feature      <Place feature attribute URI here and uncomment> ;
 #   vamp:computes_signal_type  <Place signal type URI here and uncomment> ;
     .
-<<<<<<< HEAD:bin/plugins/bbc-vamp-plugins.n3
-=======
-plugbase:bbc-energy_output_rmsdelta a  vamp:DenseOutput ;
-    vamp:identifier       "rmsdelta" ;
-    dc:title              "RMS Energy Delta" ;
-    dc:description        """Difference between RMS of previous and current blocks."""  ;
-    vamp:fixed_bin_count  "true" ;
-    vamp:unit             "" ;
-    vamp:bin_count        1 ;
-#   vamp:computes_event_type   <Place event type URI here and uncomment> ;
-#   vamp:computes_feature      <Place feature attribute URI here and uncomment> ;
-#   vamp:computes_signal_type  <Place signal type URI here and uncomment> ;
-    .
->>>>>>> 5683d94 (new muzic):RiffTabs/bin/plugins/bbc-vamp-plugins.n3
 plugbase:bbc-energy_output_lowenergy a  vamp:SparseOutput ;
     vamp:identifier       "lowenergy" ;
     dc:title              "Low Energy" ;
@@ -168,31 +86,6 @@ plugbase:bbc-energy_output_lowenergy a  vamp:SparseOutput ;
 #   vamp:computes_feature      <Place feature attribute URI here and uncomment> ;
 #   vamp:computes_signal_type  <Place signal type URI here and uncomment> ;
     .
-<<<<<<< HEAD:bin/plugins/bbc-vamp-plugins.n3
-=======
-plugbase:bbc-energy_output_average a  vamp:DenseOutput ;
-    vamp:identifier       "average" ;
-    dc:title              "Moving Average" ;
-    dc:description        """Mean of RMS values over moving average window."""  ;
-    vamp:fixed_bin_count  "true" ;
-    vamp:unit             "" ;
-    vamp:bin_count        1 ;
-#   vamp:computes_event_type   <Place event type URI here and uncomment> ;
-#   vamp:computes_feature      <Place feature attribute URI here and uncomment> ;
-#   vamp:computes_signal_type  <Place signal type URI here and uncomment> ;
-    .
-plugbase:bbc-energy_output_pdip a  vamp:DenseOutput ;
-    vamp:identifier       "pdip" ;
-    dc:title              "Dip probability" ;
-    dc:description        """Probability of the RMS energy dipping below the threshold."""  ;
-    vamp:fixed_bin_count  "true" ;
-    vamp:unit             "" ;
-    vamp:bin_count        1 ;
-#   vamp:computes_event_type   <Place event type URI here and uncomment> ;
-#   vamp:computes_feature      <Place feature attribute URI here and uncomment> ;
-#   vamp:computes_signal_type  <Place signal type URI here and uncomment> ;
-    .
->>>>>>> 5683d94 (new muzic):RiffTabs/bin/plugins/bbc-vamp-plugins.n3
 plugbase:bbc-intensity a   vamp:Plugin ;
     dc:title              "Intensity" ;
     vamp:name             "Intensity" ;
@@ -244,33 +137,6 @@ plugbase:bbc-intensity_output_intensity-ratio a  vamp:DenseOutput ;
 #   vamp:computes_feature      <Place feature attribute URI here and uncomment> ;
 #   vamp:computes_signal_type  <Place signal type URI here and uncomment> ;
     .
-<<<<<<< HEAD:bin/plugins/bbc-vamp-plugins.n3
-=======
-plugbase:bbc-peaks a   vamp:Plugin ;
-    dc:title              "Peaks" ;
-    vamp:name             "Peaks" ;
-    dc:description        """""" ;
-    foaf:maker            [ foaf:name "BBC" ] ; # FIXME could give plugin author's URI here
-    dc:rights             """(c) 2014 British Broadcasting Corporation""" ;
-#   cc:license            <Place plugin license URI here and uncomment> ; 
-    vamp:identifier       "bbc-peaks" ;
-    vamp:vamp_API_version vamp:api_version_2 ;
-    owl:versionInfo       "1" ;
-    vamp:input_domain     vamp:TimeDomain ;
-    vamp:output      plugbase:bbc-peaks_output_peaks ;
-    .
-plugbase:bbc-peaks_output_peaks a  vamp:DenseOutput ;
-    vamp:identifier       "peaks" ;
-    dc:title              "Peaks" ;
-    dc:description        """Peak and trough, in order of occurance."""  ;
-    vamp:fixed_bin_count  "true" ;
-    vamp:unit             "" ;
-    vamp:bin_count        1 ;
-#   vamp:computes_event_type   <Place event type URI here and uncomment> ;
-#   vamp:computes_feature      <Place feature attribute URI here and uncomment> ;
-#   vamp:computes_signal_type  <Place signal type URI here and uncomment> ;
-    .
->>>>>>> 5683d94 (new muzic):RiffTabs/bin/plugins/bbc-vamp-plugins.n3
 plugbase:bbc-rhythm a   vamp:Plugin ;
     dc:title              "Rhythm" ;
     vamp:name             "Rhythm" ;

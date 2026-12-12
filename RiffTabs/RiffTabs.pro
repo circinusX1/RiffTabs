@@ -1,3 +1,4 @@
+
 QT += core gui widgets multimedia network
 
 # Qt 6 moved QOpenGLWidget into its own module

@@ -25,7 +25,6 @@ Icon=RiffTabs
 Categories=AudioVideo;Audio;
 EOF
 
-<<<<<<< HEAD:bin/llinuxdeployqt.sh
 export LD_LIBRARY_PATH="${QT_PATH_AND_VER}/gcc_64/lib:$LD_LIBRARY_PATH"
 export PATH="${QT_PATH_AND_VER}/gcc_64/bin:$PATH"
 
@@ -33,16 +32,6 @@ linuxdeployqt AppDir/usr/bin/RiffTabs \
     -bundle-non-qt-libs \
     -no-translations \
     -qmake=${QT_PATH_AND_VER}/gcc_64/bin/qmake \
-=======
-export LD_LIBRARY_PATH="${QT_PATH_VER}/gcc_64/lib:$LD_LIBRARY_PATH"
-export PATH="${QT_PATH_VER}/gcc_64/bin:$PATH"
-
-linuxdeployqt AppDir/usr/bin/WebRiffStudio \
-    -unsupported-allow-new-glibc \
-    -bundle-non-qt-libs \
-    -no-translations \
-    -qmake=${QT_PATH_VER}/gcc_64/bin/qmake \
->>>>>>> 5683d94 (new muzic):RiffTabs/bin/llinuxdeployqt.sh
     -verbose=2
 
 appimagetool AppDir RiffTabs.AppImage
