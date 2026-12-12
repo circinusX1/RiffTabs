@@ -2,7 +2,9 @@
   * The web version of the RiffTabs
      * [RiffTabs](https://ghitara.com/extensions/riff.php)]
   * The web version of the Tutor
-     * [RiffTutor](https://ghitara.com/extensions/riff.php)  
+     * [RiffTutor](https://ghitara.com/extensions/riff.php)
+  * The web version of the Note Detector 
+     * [RiffTutor](https://ghitara.com/extensions/detecter.php)
   * The main web site with more tools
      * [GHITARA](https://ghitara.com)
 
