@@ -30,3 +30,8 @@
 <img width="1376" height="686" alt="image" src="https://github.com/user-attachments/assets/8e22014a-7f1f-4f12-913d-3fc3ddf1094c" />
 <img width="1381" height="690" alt="image" src="https://github.com/user-attachments/assets/010b98f4-7f42-43a0-a7ac-bcebaaff147f" />
 -- --  
+
+## Note Detetcter
+
+<img width="1138" height="766" alt="image" src="https://github.com/user-attachments/assets/c9977b03-a1a2-4ca0-9a14-3815c63ff13e" />
+
