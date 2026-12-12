@@ -49,6 +49,6 @@ Check them out, give them a try, and feel free to contribute, report bugs, or sh
 
 🎸 Happy practicing!
 
-[ buy me a coffee] (https://www.paypal.com/paypalme/ghitara106)
+[buy me a coffee](https://www.paypal.com/paypalme/ghitara106)
 
 
