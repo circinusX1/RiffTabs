@@ -5,8 +5,6 @@ Over the past two weeks, I've developed three guitar training applications with 
 
 All applications are open source, with pre-built versions available for **Linux and Windows** under the **Releases** section of the project page.
 
-Search for **RiffTabs on GitHub** to find the project!
-
 Here's a quick overview:
 
 **1. RiffTabs – Fender RiffStation Remake**
