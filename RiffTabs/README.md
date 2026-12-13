@@ -49,14 +49,6 @@ Web version:
 
 
 
-#### For the fatser_one branch to install C and headers we need the python crap (use main branch no need for these)
-```
-git clone https://github.com/MTG/essentia
-cd essesntia
-python3 waf configure --mode=release --ignore-algos=AudioLoader,MonoLoader
-python3 waf
-sudo python3 waf install
-```
 
 
 
