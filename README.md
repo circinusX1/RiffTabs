@@ -20,15 +20,17 @@
 
 ## RiffTabs
 
-     
+A remake inspired by the original Fender RiffStation, bringing back its useful guitar practice and audio analysis capabilities. 
+
+
 <img width="1389" height="920" alt="image" src="https://github.com/user-attachments/assets/41176944-4eea-4a0b-a53d-dcdcbb878786" />
 
-A modern remake inspired by the original Fender RiffStation, bringing back its useful guitar practice and audio analysis capabilities.
+
 
 -- -- 
 ## RiffTrain
 
-Choose any section of the guitar fretboard you want to practice. The application generates random notes within your selected root note and scale, helping you improve your fretboard knowledge and accuracy.
+Choose any section of the guitar fretboard you want to practice. The application generates random notes within your selected root note and scale, helping you improve your fretboard knowledge and accuracy. Also you can choose frmo 100++ most common guitar riffs paterns.
 
 You can also configure training sessions with progressive BPM settings, starting at a slower tempo and gradually increasing the speed over a duration of your choice.
 
